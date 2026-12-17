@@ -1,4 +1,4 @@
-# Voxel-Tile_LightingFork
+# Voxel-Tile_LightingFork_Open-Source
 heres the original devforum post: https://devforum.roblox.com/t/how-can-i-make-a-lighting-like-in-baldis-basics-plus/2929466
 
 #A Little Note: this system can be Buggy sometimes, so use it carefully.
