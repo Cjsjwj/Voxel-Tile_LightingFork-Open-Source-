@@ -1,5 +1,6 @@
 # Voxel-Tile_LightingFork
 heres the original devforum post: https://devforum.roblox.com/t/how-can-i-make-a-lighting-like-in-baldis-basics-plus/2929466
+#A Little Note: this system can be Buggy sometimes, so use it carefully.
 
 This is a Fork of a Roblox Script from: "SakyceWasTaken", it adds more Things, Such as Decals, Textures, Imagelabels Support, and Baked Lighting!!! :D
 #What is About?
