@@ -8,8 +8,8 @@ This is a Fork of a Roblox Script from: "SakyceWasTaken", it adds more Things, S
 It is a lighting System that Recreates the Baldi's Basics Lighting style or Minecraft, i just created an Fork of that for fun.
 #How to setup this thing
 
-First: Download the .luau File, Second: Insert in StarterGui in your Game[IF!! it got imported as ServerScript then Create a New localScript with the Same name as the Downloaded .luau file, and copy and paste the code inside to the LocalScript]. After that, do this
-Insert these Attributes: 
+First: Download the .luau File, Second: Insert in StarterGui in your Game[IF!! it got imported as ServerScript then Create a New localScript with the Same name as the Downloaded .luau file, and copy and paste the code inside to the LocalScript]. After that Insert these Attributes:
+
 <img width="377" height="71" alt="Captura de tela 2026-12-16 220553" src="https://github.com/user-attachments/assets/cef5b18b-d9f8-4246-88be-cd6e502a77c0" />
 
 #How to use it
