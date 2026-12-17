@@ -12,8 +12,6 @@ First: Download the .luau File, Second: Insert in StarterGui in your Game[IF!! i
 
 <img width="377" height="71" alt="Captura de tela 2026-12-16 220553" src="https://github.com/user-attachments/assets/cef5b18b-d9f8-4246-88be-cd6e502a77c0" />
 
-#How to use it
-
 Insert a Tag for the Light Emitter, Called("LightEmitter"), now Insert these Attributes:
 <img width="352" height="134" alt="Captura de tela 2026-12-01 135228" src="https://github.com/user-attachments/assets/538d41aa-f27d-4525-af9c-209494aa2145" />
 *Now insert a Tag for the Light Receiver(Part that Receives the Light) Called "LightReceiver", your done!
