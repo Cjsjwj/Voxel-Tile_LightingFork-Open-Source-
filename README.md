@@ -17,5 +17,5 @@ Insert a Tag for the Light Emitter, Called("LightEmitter"), now Insert these Att
 *BONUS: You can create Shadow with LightEmitters!! just set the intensity to -1, and Color3 to 255,255,255 :D
 
 #Showcase of the System:
-
+>"Wow so Accurate!!11"
 <img width="495" height="361" alt="Captura de tela 2026-11-30 193554" src="https://github.com/user-attachments/assets/22b4ff31-9393-4300-af26-be85998a340c" />
